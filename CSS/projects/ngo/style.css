@@ -1,0 +1,140 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+nav{
+    width: 100%;
+    height: 75px;
+    line-height: 75px;
+    padding: 0px 100px;
+    position: fixed;
+    background-image: linear-gradient(hsl(46, 92%, 48%));
+}
+nav .logo p{
+    font-size: 50px;
+    font-weight: bold;
+    float: left;
+    color: black;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+}
+nav ul{
+    float: right;
+}
+nav li{
+    display: inline-block;
+    list-style: none;
+}
+nav li a{
+    font-size: 18px;
+    text-transform: uppercase;
+    padding: 0px 10px;
+    color: black;
+    text-decoration: none;
+}
+nav li a:hover{
+    text-decoration: underline;
+    transition: all 0.5s ease 0s;
+}
+.content-items img{
+    width: 100%;
+    height:700px;
+    background-size: cover;
+    background-position: center;
+    margin-top: 50px;
+}
+.text{
+    position: absolute;
+    top: 25%;
+    color: black;
+    padding: 10px;
+    margin-left: 70px;
+
+}
+p{
+    color:rgb(230, 171, 22);
+    font-size: 20px;
+    font-family:cursive;
+}
+h4{
+    color: black;
+    font-size: 75px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Mr+Dafoe&display=swap');
+#pp{
+    color:rgb(230, 171, 22);
+    font-family:"Mr.Dafoe" ,cursive;
+    font-weight:400;
+    font-style:normal;
+}
+button{
+    color: black;
+    background-color: rgb(230, 171, 22);
+    margin-top: 20px;
+    padding: 10px;
+    border-radius:20px;
+    font-size:20px;
+}
+#main{
+    display: flex;
+    padding: 20px;
+    width: 100%;
+}
+.inmain{
+    background-color: rgb(230, 171, 22) ;
+    color:black;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    font-size: 25px;
+    text-align:justify;
+}
+#pop{
+    color:white;
+    font-size: 20px;
+}
+.inmain:hover{
+    transition: all 0.5s ease;
+    transform: scale(110%);
+}
+h3{
+    text-align: center;
+    font-size: 40px;
+}
+.main2 img{
+    height: 300px;
+    width: 500px ;
+    float: right;
+    margin-right: 20px;
+}
+#para{
+    margin-top:100px;
+    margin-left: 80px;
+}
+.hi{
+    margin-top: 100px;
+}
+.hi img{
+ float: left;
+ height: 300px;
+ width: 500px;
+ margin-left: 20px;
+ padding: 20px;
+}
+#hello{
+    padding: 100px;
+}
+footer{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: grey;
+}
+.foot img{
+    height: 200px;
+    width: 200px;
+    padding-top: 10px;
+}

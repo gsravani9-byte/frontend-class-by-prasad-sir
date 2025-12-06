@@ -1,0 +1,35 @@
+body{
+    height:2000px;
+}
+.div1{
+    color: white;
+    background-color: black;
+    width:100%;
+    height: 60px;
+    text-align: center;
+    font-size:50px;
+    position: fixed;
+}
+.parent{
+    height: 500px;
+    width:100%;
+    border: 2px dotted black;
+    position: relative;
+    top:70px
+}
+.box1{
+    height: 80px;
+    width: 80px;
+    position:sticky;
+    background-color: black;
+    border-radius: 50%;
+    left:20px;
+    top:90px;
+}
+img{
+    height: 50px;
+    width:50px;
+    position: absolute;
+    right:10px;
+    position: fixed;
+}
